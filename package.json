@@ -1,0 +1,1 @@
+{"description":"Pseudo-3D sunset harbor kart racer: 8 karts, 3 laps, drift boosts, comeback items.","name":"sunset-harbor-gp-kart-racer","private":true,"scripts":{"build":"node main.ts","test":"node --test tests/logic.test.mjs"},"type":"module"}
